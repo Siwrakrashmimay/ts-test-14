@@ -1,0 +1,16 @@
+{
+  "name": "ts-merge-three",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "tsx": "^4.7.0",
+    "vitest": "^1.5.0"
+  }
+}
